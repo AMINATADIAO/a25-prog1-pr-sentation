@@ -1,0 +1,15 @@
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\bin\Debug\net9.0\a25-prog1-pr-sentation.exe
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\bin\Debug\net9.0\a25-prog1-pr-sentation.deps.json
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\bin\Debug\net9.0\a25-prog1-pr-sentation.runtimeconfig.json
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\bin\Debug\net9.0\a25-prog1-pr-sentation.dll
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\bin\Debug\net9.0\a25-prog1-pr-sentation.pdb
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.GeneratedMSBuildEditorConfig.editorconfig
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.AssemblyInfoInputs.cache
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.AssemblyInfo.cs
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.csproj.CoreCompileInputs.cache
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.sourcelink.json
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.dll
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\refint\a25-prog1-pr-sentation.dll
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.pdb
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\a25-prog1-pr-sentation.genruntimeconfig.cache
+M:\session automne 2025\Prog1\a25-prog1-pr-sentation\obj\Debug\net9.0\ref\a25-prog1-pr-sentation.dll
